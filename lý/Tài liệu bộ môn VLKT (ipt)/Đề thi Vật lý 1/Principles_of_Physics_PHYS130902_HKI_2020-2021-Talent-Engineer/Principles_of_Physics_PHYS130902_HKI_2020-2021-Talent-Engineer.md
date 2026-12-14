@@ -1,0 +1,130 @@
+## FINAL EXAMINATION
+
+SEMESTER 1 – ACADEMIC YEAR 2020-2021 Course name: Principles of Physics 1 Course ID: PHYS130902 Exam code: 01; Number of pages: 03; Duration: 90 minutes.
+
+Note: + Proctors are not allowed to give any unauthorised explanation.
+
++ Students are allowed to use one A4 paper sheet as a memory aid.
+
+## Question 1: (0.5 marks/10)
+
+A particle moves according to the law  $x = A \sin \pi$  , where  $x$  is the displacement and  $t$  is time. Find the distance be traversed by the particle in 3.0 s.
+
+Question 2: (1.5 marks/10)
+
+F = 50 N
+
+A thin cylindrical wheel of radius r = 40 cm is allowed to spin on frictionless axle. The wheel, which initially at rest, has a tangential force applied at right angles to its radius of magnitude 50 N as shown in Fig. 1a. The wheel has a moment of inertia equal to 20 kg m2 . Calculate a) The torque applied to the wheel b) The angular acceleration of the wheel c) The angular velocity of the wheel after 3 s d) The total angle swept out in this time axle Fig. 1
+
+## Question 3: (1.0 marks/10)
+
+A ski jumper leaves the ski track moving in the horizontal direction with a speed of v m/s (Fig. 2). The landing incline below his falls off with a slope of D. Where does he land on the incline?
+
+## Question 4: (1.0 marks/10)
+
+Fig. 2
+
+When the metal ring and metal sphere in Fig. 3 are both at room temperature, the sphere can barely be passed through the ring. a) After the sphere is warmed in a flame, it cannot be passed through the ring. Explain. b) What if? What if the ring is warmed and the sphere is left at room temperature? Does the sphere pass through the ring? Fig. 3
+
+Fig. 4
+
+Two blocks with masses  $m _ { I }$  and  $m _ { 2 }$  are attached by an unstretchable string around a frictionless pulley of radius r and moment of inertia I (Fig. 4). Assume that there is no slipping of the string over the pulley and that the coefficient of kinetic friction between the two blocks and between the lower one and the floor is identical. If a horizontal force  $F$  is applied to  $m _ { 1 } ,$  calculate the acceleration of m\_1.
+
+## Question 6: (2.0 marks/10)
+
+v=3.0 ms-1 A 600 Fig. 5a Fig. 5b
+
+A spring is used to stop a crate of mass 50 kg which is sliding on a horizontal surface. The spring has a spring constant k = 20 kN/m and is initially in its equilibrium state. In position A shown in the Fig. 5a (left-hand side) the crate has a velocity of 3.0 m/s. The compression of the spring when the crate is instantaneously at rest (position B in the Fig. 5b – right-hand side) is 120 mm.
+
+a) What is the work done by the spring as the crate is brought to a stop?  
+b) Write an expression for the work done by friction during the stopping of the crate (in terms of the coefficient of kinetic friction).  
+c) Determine the coefficient of friction between the crate and the surface.
+
+## Question 7: (2.0 marks/10)
+
+The initial values for the volume and pressure of a certain amount of nitrogen gas are  $V _ { l } = 0 . 0 6 \mathrm { ~ m ^ { 3 } }$  and  $p _ { I } = 1 0 ^ 5 ~ \mathrm { N / m ^ 2 }$  , respectively. First, the gas undergoes an isovolumetric process (process  $1 - 2$ ), which trips the pressure; then it is followed by an isobaric process (process 2 – 3), which reduces the volume by a factor of three; finally, the volume of the gas is tripled by an isothermal process (process 3 – 4).
+
+a) Given the initial and final temperatures, T\_{1 and T4, of the nitrogen gas if the temperature after the first (isovolumetric) process is  $T _ { 2 } \! = \! 1 0 8 3$  K. b) Find the volume, V\_{+, and pressure, p\_4, at the final state of the gas, and then sketch the three processes in a p-V diagram.
+
+c) - How much heat is gained by nitrogen gas during the first (isovolumetric) process and how much heat is given away by nitrogen gas during the second (isobaric process)? The amount of heat required to raise the temperature of 1 mol of nitrogen by 1K while the gas pressure is kept constant is  $c _ { p } = 2 9 . 1 2$  J/(mol K).
+
+d) Find the change in the internal energy of the nitrogen gas by the end of the final process compared to the initial value.
+
+Where g = 9.80 m/s2 ; R = 8.31 J/mol.K; Cv = Cr/y; y = 1.4 for diatomic gases
+
+Assessed in
+
+| Learning outcome mapping                                                                                                                          |                   |
+|---------------------------------------------------------------------------------------------------------------------------------------------------|-------------------|
+| [ELO 1.1]: Understanding various concepts, theorems, and laws related to classical mechanics.                                                     | Questions 1, 2    |
+| [ELO 3.1]: To express the learned knowledge by problem solving capability and answer questions related to the concepts learned.                   |                   |
+| [ELO 2.1]: Applying the knowledge and skills required to solve the problems in mechanics.                                                         | Questions 3, 5, 6 |
+| [ELO 3.1]: To express the learned knowledge by problem solving capability and answer questions related to the concepts learned.                   |                   |
+| [ELO 2.1]: Applying the principles of thermodynamics to explain the phenomena related to the temperature as well as solving the related problems. | Question 4, 7     |
+| [ELO 3.1]: To express the learned knowledge by problem solving capability and answer questions related to the concepts learned.                   |                   |
+
+Approved by program chair (signed and named)
+
+## KEYS AND SCORES FOR QUESTIONS Final Exam of Principles of Physics 1 Edited by:
+
+| Question                                                                            | Answer                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                | Marks |
+|-------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|
+| x = Asin \pi t = Asin \omega t where \omega is the angular velocity, \omega= \pi \$ |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |       |
+| 1 (0.5)                                                                             | Time period                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           | 0.5   |
+|                                                                                     | a) \tau=rxF \tau = rFsin\theta = (0.4 m)(50 N)sin90p = 20 N.m b) τ = α                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                | 0.25  |
+|                                                                                     | In 2 (a quarter of the cycle) the distance covered is A. Therefore in 3 s the distance covered will be 6A                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             | 0.25  |
+| 2 (1.5)                                                                             | \$\alpha = \frac { \tau } { I } = \frac { 2 0 } { 2 0 } = 1 . 0 \ r a d / s ^ 2\$                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |       |
+|                                                                                     | c) o = on + t = 0 + 1 x 3 = 3 rad s \$\omega ^ 2 = \omega _ o ^ 2 + 2 \alpha \theta ; \quad \theta = \frac { 3 ^ 2 - 0 } { 2 - 1 } = 4 . 5 \text { r a d }\$ d) 2x1                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   | 0.5   |
+|                                                                                     |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       | 0.5   |
+|                                                                                     | The initial velocity components are \$v_{ni}= v m/s ;\$v_{ji}=0; The jumper’s x and y coordinates at the landing point are \$x_{j} = d cos®; y_{j = -d sinФ. (1) x = vnit; (2) y t = vnit - (1/2)gt 2 , (3) d cos = vnit; (4) -d sinФ = -(1/2)gt 2.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   | 0.25  |
+|                                                                                     | Solve Equ. (3) for t and sub. The result into Equ. (4): ( di                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          | 0.25  |
+| 3(1.0)                                                                              |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |       |
+|                                                                                     |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       | 0.25  |
+| Solve for d: Thus, x and y coordinates of the point at which the skier lands        |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |       |
+|                                                                                     |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       | 0.25  |
+| 4(1.0)                                                                              | a) The sphere expands when heated, so that it no longer fits through the ring. With the sphere still hot, you can separate the sphere and ring by heating the ring. This more surprising result occurs because the thermal expansion of the ring is not like the inflation of a blood-pressure cuff. Rather, it is like a photographic enlargement; every linear dimension, including the hole diameter, increases by the same factor. The reason for this is that the atoms everywhere, including those around the inner circumference, push away from each other. The only way that the atoms can accommodate the greater distances is for the circumference—and corresponding diameter—to grow. This property was once used to fit | 0.5   |
+
+| metal rims to wooden wagon wheels. If the ring is heated and the sphere left at room temperature, the sphere would pass through the ring with more space to spare   |     |
+|---------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----|
+| b) Heating the ring increases its diameter, the sphere can pass through it easily. The hole in the ring expands as if it were filled with the material of the ring. | 0.5 |
+| Free body diagram for twos blocks and the pulley are shown in Fig.                                                                                                  |     |
+
+0.5
+
+|                                                                 |                                                     |     | (c)                                                                                                                    |      |
+|-----------------------------------------------------------------|-----------------------------------------------------|-----|------------------------------------------------------------------------------------------------------------------------|------|
+|                                                                 | The Equs. Of motion for m_1, m_2 and the pulley are |     |                                                                                                                        | 0.5  |
+| 5(2.0)                                                          | m 1: mia = F - fi - f 2 - T1, - (1)                 |     |                                                                                                                        |      |
+|                                                                 | m2 m2a = T 2 - f 2,                                 | (2) |                                                                                                                        |      |
+| Pulley (T1 -T 2 ) = a = r . (3)                                 |                                                     |     |                                                                                                                        |      |
+|                                                                 | Balancing the vertical forces                       |     |                                                                                                                        | 0.5  |
+| N 1 = N_2 + mi g = (m1+m2) g                                    |                                                     |     |                                                                                                                        |      |
+| N_{2 = m2g\$                                                    |                                                     |     |                                                                                                                        |      |
+| Frictional forces are                                           |                                                     |     |                                                                                                                        |      |
+|                                                                 | f i = 1 = p(m1+m2)g;                                | (4) |                                                                                                                        | 0.5  |
+|                                                                 | \$f_2=N_2=m2g.                                      | (5) |                                                                                                                        |      |
+| Combining (1), (2), (3), (4) and (5), eliminating fi , f2 and T |                                                     |     |                                                                                                                        |      |
+| -F-u(m+3m2 )g \$m{1+m2+\$ I                                     |                                                     |     |                                                                                                                        |      |
+|                                                                 | a) Work done by the spring                          |     | \$W _ s = \frac { 1 } { 2 } k x ^ 2 = \frac { 1 } { 2 } \times 2 0 \times 1 0 ^ 3 \times ( 0 . 1 2 ) ^ 2 = 1 4 4 . J\$ | 0.5  |
+| 6(2.0)                                                          |                                                     |     | \$W _ f = \frac { 1 } { 2 } m v ^ 2 - W _ s = \frac { 1 } { 2 } \times 5 0 \times 3 ^ 2 - 1 4 4 = 8 1 J\$              | 0.5  |
+|                                                                 | b) Work done by friction c) W{j = ungs              |     |                                                                                                                        | 0.5  |
+|                                                                 | 4 mer 50-9.55(0.60-0121) 2200                       |     |                                                                                                                        | 0.5  |
+| a) and b)                                                       |                                                     |     |                                                                                                                        |      |
+|                                                                 |                                                     |     |                                                                                                                        | 0.25 |
+| 7(2.0)                                                          |                                                     |     |                                                                                                                        |      |
+
+## 1831
+
+0.25
+
+ $T _ 4 = T _ 3 = 3 6 I \ K \ ( 3 \rightarrow 4 \text { i s o t h e r m a l p r o c e s s } ) ;$   $\frac { P V _ 3 } { T _ 1 } = \frac { P _ 2 V _ 1 } { T _ 2 } ; \quad P _ 4 = \frac { V _ 3 T _ 2 } { V _ 1 T _ 2 } P _ 3 = \frac { V _ 2 T _ 2 } { 3 V _ 2 T _ 2 } P _ 2 = \frac { P _ 2 } { 3 } = P _ 1 = 1 0 ^ 5 N / m ^ 2$   $V _ d = \frac { m R T _ 4 } { P } = \frac { 2 \times 8 . 3 1 \times 3 6 1 } { 1 0 ^ 5 } = 0 . 0 6 m ^ 3 .$  P,
+
+0.25 0.25
+
+Thus, the P, V, T coordinates of the initial and final points on the indicator diagram is identical.
+
+c) Heat gained by  $N _ { 2 }$  in the first (isovolumetric) process, Fig. below:
+
+isovolumetric
+
+V/3 V  $C _ V = C _ p / \gamma = 2 9 . 1 2 / I . 4 = 2 0 . 8 J ( m o l K ) ;$  Q1 = nCvAT=2×20.8x(1083-311)=32115 J;  $W _ { I 2 } = 0 \; \; ( 1 \rightarrow 2$  isovolumetric); thus,  $A E _ { I } = Q _ { I } = 3 2 1 1 5 \; J$  Q\_2 = nCpAT = 2×29.12x(361-1083) = -42049 J  $W _ { 2 3 } = P A V = P _ 2 ( V _ 3 - V _ 2 ) = - 3 \times I O ^ 5 \times ( 2 / 3 ) x 0 . 0 6 = - 1 2 0 0 0 \, J ;$  Thus,  $A E _ 2 = Q _ 3 - W _ { 2 3 } = - 4 2 0 4 9 - ( - 1 2 0 0 0 ) = 3 0 0 4 9 \, J$   $A E _ 3 = 0 \left ( 3 \rightarrow 4 ~ i s o t h e r m a l ~ p r o c e s s \right )$  d) Net change in energy E = E1 + E 2 + E 3 = 32115 – 30049 + 0 = 2066 J 0.25 0.25 0.5
